@@ -16,7 +16,7 @@
     - `build`: ビルド (各ツールの `Makefile` など) の変更
     - `ci`: CI (`.github/`) の変更
     - `chore`: そのほかの雑務 (最初のコミット、`.gitignore` など)
-  - scope は、変更のあるツール (ディレクトリ名: `server` / `caltime` / `mail` / `iperf` / `zlib` / `counter` / `tz` / `json` / `hex` / `expect`)。複数のツールにまたがるときは、省略する。
+  - scope は、変更のあるツール (ディレクトリ名: `server` / `caltime` / `mail` / `iperf` / `zlib` / `counter` / `tz` / `json` / `hex` / `expect` / `loc`)。複数のツールにまたがるときは、省略する。
   - 互換性を壊す変更は、type (または scope) の直後に、感嘆符を付ける (Conventional Commits の仕様のとおり)。
   - 複数の type にまたがるときは、変更の中心になる type にする。
 - 件名のあとに空行を 1 行入れて、本文を書く。本文はダッシュ/ハイフンで始まる箇条書き (例: `- Fix bug in parser`)。箇条書きの各行の間には、空行を入れない
